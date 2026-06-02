@@ -1,0 +1,10 @@
+services:
+  icd-api:
+    image: whoicd/icd-api
+    container_name: icd-api
+    ports:
+      - "8080:80"  # Map host port 8080 to container port 80
+    environment:
+      - acceptLicense=true
+      - saveAnalytics=true
+    restart: unless-stopped
